@@ -1,0 +1,34 @@
+
+from ejercicios.ejercicio1 import ejercicio1
+from ejercicios.ejercicio2 import ejercicio1
+from ejercicios.ejercicio3 import ejercicio1
+from ejercicios.ejercicio4 import ejercicio1
+
+def menuPrincipal():
+    while True:
+        print("\n :: menu ::")
+        print("1. Ejercicio 1")
+        print("2. Ejercicio 2")
+        print("3. Ejercicio 3")
+        print("4. Ejercicio 4")
+        print("5. salir")
+            
+op = int(input("Ingresa la opcion deseada"))
+print()
+match(op):
+    case 1:
+        ejercicio_1()
+        print("\n")
+    case 2:
+        ejercicio_2()
+        print("\n")
+    case 3:
+        ejercicio_3()
+        print("/n")
+    case 4:
+        ejercicio_5()
+        print("\n")
+        
+    case _:
+        print("opcion invalida, intente nuevamente")
+        print("\n")
